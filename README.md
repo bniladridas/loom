@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/basebin/loom/main/.github/assets/thumbnail.png" alt="loom" width="100%">
+</p>
+
 # Loom: High-Performance Product Page Framework
 
 Loom is a lightweight JavaScript framework designed for building fast-loading landing experiences and product pages.
