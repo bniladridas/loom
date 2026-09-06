@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/basebin/loom/main/.github/assets/thumbnail.png" alt="loom" width="100%">
+  <img src="https://raw.githubusercontent.com/Coccinella-Labs/loom/main/.github/assets/thumbnail.png" alt="loom" width="100%">
 </p>
 
 # Loom: High-Performance Product Page Framework
